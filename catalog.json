@@ -1,0 +1,13 @@
+{
+  "items": [
+    { "sec": "lec", "title": "أهمية العلم الشرعي",        "url": "https://example.com/audio/lectures/001.mp3" },
+    { "sec": "lec", "title": "فضل الصبر",                  "url": "https://example.com/audio/lectures/002.mp3" },
+    { "sec": "khu", "title": "خطبة الجمعة: تقوى الله",     "url": "https://example.com/audio/khutab/001.mp3" },
+    { "sec": "les", "cat": "complete", "title": "شرح الأصول الثلاثة - كامل", "url": "https://example.com/audio/lessons/usul-thalatha-full.mp3" },
+    { "sec": "les", "cat": "aqidah",   "title": "شرح العقيدة الواسطية - الدرس 1", "url": "https://example.com/audio/lessons/wasitiyya-01.mp3" },
+    { "sec": "les", "cat": "tawheed",  "title": "شرح كتاب التوحيد - الدرس 1",     "url": "https://example.com/audio/lessons/tawheed-01.mp3" },
+    { "sec": "les", "cat": "fiqh",     "title": "شرح عمدة الفقه - الدرس 1",       "url": "https://example.com/audio/lessons/fiqh-01.mp3" },
+    { "sec": "fat", "cat": "fiqh",     "title": "حكم الصلاة في الطائرة",          "url": "https://example.com/audio/fatawa/001.mp3" },
+    { "sec": "clp", "cat": "akhlaq",   "title": "حسن الخلق",                      "url": "https://example.com/audio/clips/001.mp3" }
+  ]
+}
